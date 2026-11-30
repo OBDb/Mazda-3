@@ -1,0 +1,8 @@
+command_id: 7E0.01A4
+test_cases:
+- expected_values:
+    GEAR_ACT: 0
+    GEAR_ACT_SUP: 1
+    GEAR_RAT: 3.487
+    GEAR_RAT_SUP: 1
+  response: 7E80641A403000D9F
