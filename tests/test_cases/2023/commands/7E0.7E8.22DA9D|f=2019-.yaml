@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MAZDA3_BAT_INTERNAL_RES: 0.00517
   response: 7E80562DA9D0205
+- expected_values:
+    MAZDA3_BAT_INTERNAL_RES: 0.00524
+  response: 7E80562DA9D020C
