@@ -4,11 +4,23 @@ test_cases:
     MAZDA3_BRAKE_FLUID_P: 0
   response: 7E80562280A0000
 - expected_values:
+    MAZDA3_BRAKE_FLUID_P: 753.125
+  response: 7E80562280A03C4
+- expected_values:
     MAZDA3_BRAKE_FLUID_P: 778.90625
   response: 7E80562280A03E5
 - expected_values:
     MAZDA3_BRAKE_FLUID_P: 803.90625
   response: 7E80562280A0405
+- expected_values:
+    MAZDA3_BRAKE_FLUID_P: 881.25
+  response: 7E80562280A0468
+- expected_values:
+    MAZDA3_BRAKE_FLUID_P: 1008.59375
+  response: 7E80562280A050B
+- expected_values:
+    MAZDA3_BRAKE_FLUID_P: 1674.21875
+  response: 7E80562280A085F
 - expected_values:
     MAZDA3_BRAKE_FLUID_P: 1904.6875
   response: 7E80562280A0986
