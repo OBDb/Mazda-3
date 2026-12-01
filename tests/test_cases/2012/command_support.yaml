@@ -12,6 +12,7 @@ supported_commands_by_ecu:
   - 720.728.2261B1:MAZDA3_FUEL_LEVEL
   "7DF":
   - 7DF.0104
+  - 7DF.010C
   - 7DF.0110
   - 7DF.0143
   - 7DF.0144
