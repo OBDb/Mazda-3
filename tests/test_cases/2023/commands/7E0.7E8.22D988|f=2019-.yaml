@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22D988|f=2019-
+test_cases:
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.145
+  response: 7E80562D988754D
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.17
+  response: 7E80562D9887552
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.195
+  response: 7E80562D9887557
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.23
+  response: 7E80562D988755E
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.255
+  response: 7E80562D9887563
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.285
+  response: 7E80562D9887569
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.315
+  response: 7E80562D988756F
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.345
+  response: 7E80562D9887575
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.375
+  response: 7E80562D988757B
+- expected_values:
+    MAZDA3_BAT_ACCUMULATED_AMP: 50.405
+  response: 7E80562D9887581
