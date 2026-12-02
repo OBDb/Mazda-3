@@ -4,5 +4,5 @@ test_cases:
     MAZDA3_FLI: 7.45098
   response: 7E80462F42F13
 - expected_values:
-    MAZDA3_FLI: 96.86275
-  response: 7E80462F42FF7
+    MAZDA3_FLI: 97.64706
+  response: 7E80462F42FF9
