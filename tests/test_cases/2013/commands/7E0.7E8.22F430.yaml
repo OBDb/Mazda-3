@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.22F430
+test_cases:
+- expected_values:
+    MAZDA3_WARMUP_CLR: 233
+  response: |-
+    7E90462F430FF
+    7E80462F430E9
