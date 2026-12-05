@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220307
 test_cases:
 - expected_values:
-    MAZDA3_FP_LD: 35.7666
-  response: 7E8056203072DC8
+    MAZDA3_FP_LD: 27.96326
+  response: 7E80562030723CB
 - expected_values:
     MAZDA3_FP_LD: 35.91919
   response: 7E8056203072DFA
