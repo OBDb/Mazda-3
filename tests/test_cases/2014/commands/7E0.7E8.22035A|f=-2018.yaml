@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22035A|f=-2018
 test_cases:
 - expected_values:
+    MAZDA3_BARO_V_7E0: 4.03226
+  response: 7E80562035A0339
+- expected_values:
     MAZDA3_BARO_V_7E0: 4.07136
   response: 7E80562035A0341
 - expected_values:
