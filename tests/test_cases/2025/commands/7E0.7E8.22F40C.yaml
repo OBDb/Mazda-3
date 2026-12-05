@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F40C
 test_cases:
 - expected_values:
-    MAZDA3_RPM: 690.75
-  response: 7E80562F40C0ACB
+    MAZDA3_RPM: 606.75
+  response: 7E80562F40C097B
 - expected_values:
     MAZDA3_RPM: 832
   response: 7E80562F40C0D00

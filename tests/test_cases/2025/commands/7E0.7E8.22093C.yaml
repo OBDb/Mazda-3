@@ -4,8 +4,8 @@ test_cases:
     MAZDA3_ETC_ACT_DEG: 0.23047
   response: 7E80562093C0076
 - expected_values:
-    MAZDA3_ETC_ACT_DEG: 4.50977
-  response: 7E80562093C0905
+    MAZDA3_ETC_ACT_DEG: 2.00586
+  response: 7E80562093C0403
 - expected_values:
     MAZDA3_ETC_ACT_DEG: 12.49805
   response: 7E80562093C18FF
