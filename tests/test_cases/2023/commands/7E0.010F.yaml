@@ -4,5 +4,5 @@ test_cases:
     IAT: 9
   response: 7E803410F31
 - expected_values:
-    IAT: 23
-  response: 7E803410F3F
+    IAT: 33
+  response: 7E803410F49

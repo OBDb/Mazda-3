@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     MAZDA3_TT_RR: 44
   response: 72E0462D9295E
+- expected_values:
+    MAZDA3_TT_RR: null
+  response: 72E0462D929FE
