@@ -1,17 +1,11 @@
 command_id: 7E0.7E8.22DD01|fc=1,f=2014-
 test_cases:
 - expected_values:
-    MAZDA3_ODO: 165221
-  response: 7E80662DD01028565
-- expected_values:
-    MAZDA3_ODO: 209146
-  response: 7E80662DD010330FA
+    MAZDA3_ODO: 133640
+  response: 7E80662DD01020A08
 - expected_values:
     MAZDA3_ODO: 209149
   response: 7E80662DD010330FD
-- expected_values:
-    MAZDA3_ODO: 209161
-  response: 7E80662DD01033109
 - expected_values:
     MAZDA3_ODO: 360660
   response: 7E80662DD010580D4

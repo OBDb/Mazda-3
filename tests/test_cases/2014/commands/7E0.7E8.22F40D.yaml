@@ -6,3 +6,8 @@ test_cases:
 - expected_values:
     MAZDA3_VSS: 116
   response: 7E80462F40D74
+- expected_values:
+    MAZDA3_VSS: 0
+  response: |-
+    7E90462F40D00
+    7E80462F40D00
