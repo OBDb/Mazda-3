@@ -4,14 +4,30 @@ test_cases:
     MAZDA3_ENG_LOAD_PCT: 13.33333
   response: 7E80462F40422
 - expected_values:
-    MAZDA3_ENG_LOAD_PCT: 16.86275
-  response: 7E80462F4042B
+    MAZDA3_ENG_LOAD_PCT: 14.90196
+  response: |-
+    7E80462F40426
+    7E90462F40426
 - expected_values:
-    MAZDA3_ENG_LOAD_PCT: 20
-  response: 7E80462F40433
+    MAZDA3_ENG_LOAD_PCT: 18.43137
+  response: |-
+    7E80462F4042F
+    7E90462F4042F
 - expected_values:
-    MAZDA3_ENG_LOAD_PCT: 30.98039
-  response: 7E80462F4044F
+    MAZDA3_ENG_LOAD_PCT: 18.82353
+  response: |-
+    7E80462F40430
+    7E90462F40430
 - expected_values:
     MAZDA3_ENG_LOAD_PCT: 34.11765
   response: 7E80462F40457
+- expected_values:
+    MAZDA3_ENG_LOAD_PCT: 26.27451
+  response: |-
+    7E90462F40420
+    7E80462F40443
+- expected_values:
+    MAZDA3_ENG_LOAD_PCT: 62.7451
+  response: |-
+    7E90462F404A2
+    7E80462F404A0
