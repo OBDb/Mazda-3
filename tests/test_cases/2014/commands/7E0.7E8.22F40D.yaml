@@ -4,6 +4,16 @@ test_cases:
     MAZDA3_VSS: 0
   response: 7E80462F40D00
 - expected_values:
+    MAZDA3_VSS: 11
+  response: |-
+    7E80462F40D0B
+    7E90462F40D0B
+- expected_values:
+    MAZDA3_VSS: 31
+  response: |-
+    7E80462F40D1F
+    7E90462F40D1E
+- expected_values:
     MAZDA3_VSS: 116
   response: 7E80462F40D74
 - expected_values:
@@ -11,3 +21,8 @@ test_cases:
   response: |-
     7E90462F40D00
     7E80462F40D00
+- expected_values:
+    MAZDA3_VSS: 37
+  response: |-
+    7E90462F40D25
+    7E80462F40D25
