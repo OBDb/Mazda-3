@@ -22,5 +22,5 @@ test_cases:
     MAZDA3_ODO: 89599
   response: 7E80662DD01015DFF
 - expected_values:
-    MAZDA3_ODO: 112128
-  response: 7E80662DD0101B600
+    MAZDA3_ODO: 112462
+  response: 7E80662DD0101B74E
