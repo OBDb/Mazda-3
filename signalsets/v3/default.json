@@ -1164,7 +1164,7 @@
         }}
     }
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1E16"}, "freq": 0.25,
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1E16"}, "freq": 0.25, "dbgfilter": { "to": 2013, "from": 2015 },
   "signals": [
     {"id": "MAZDA3_ACT_GEAR_RAT", "path": "Transmission", "fmt": { "len": 16, "max": 15.99, "div": 4096, "unit": "scalar" }, "name": "AT, actual gear ratio"}
   ]},
