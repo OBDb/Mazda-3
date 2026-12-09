@@ -4,11 +4,11 @@ test_cases:
     MAZDA3_CAT_TEMP: 14.3
   response: 7E80562F43C021F
 - expected_values:
-    MAZDA3_CAT_TEMP: 50.6
-  response: 7E80562F43C038A
-- expected_values:
     MAZDA3_CAT_TEMP: 63
   response: 7E80562F43C0406
 - expected_values:
-    MAZDA3_CAT_TEMP: 73.8
-  response: 7E80562F43C0472
+    MAZDA3_CAT_TEMP: 111.3
+  response: 7E80562F43C05E9
+- expected_values:
+    MAZDA3_CAT_TEMP: 538.9
+  response: 7E80562F43C169D

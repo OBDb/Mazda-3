@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22F446
+test_cases:
+- expected_values:
+    MAZDA3_AAT_7E0: 16
+  response: 7E80462F44638
+- expected_values:
+    MAZDA3_AAT_7E0: 17
+  response: 7E80462F44639
+- expected_values:
+    MAZDA3_AAT_7E0: 19
+  response: 7E80462F4463B
+- expected_values:
+    MAZDA3_AAT_7E0: 22
+  response: 7E80462F4463E
+- expected_values:
+    MAZDA3_AAT_7E0: 23
+  response: 7E80462F4463F
+- expected_values:
+    MAZDA3_AAT_7E0: 31
+  response: 7E80462F44647
+- expected_values:
+    MAZDA3_AAT_7E0: 33
+  response: 7E80462F44649

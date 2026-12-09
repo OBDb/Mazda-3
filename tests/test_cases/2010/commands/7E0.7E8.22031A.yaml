@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     MAZDA3_VCT_INT_ERR: -0.3125
   response: 7E80562031AFFFB
+- expected_values:
+    MAZDA3_VCT_INT_ERR: -0.0625
+  response: 7E80562031AFFFF

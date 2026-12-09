@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.2203BD
 test_cases:
 - expected_values:
-    MAZDA3_CL_LC: 0.00476
-  response: 7E8056203BD0027
+    MAZDA3_CL_LC: 0.00061
+  response: 7E8056203BD0005
 - expected_values:
-    MAZDA3_CL_LC: 0.00659
-  response: 7E8056203BD0036
-- expected_values:
-    MAZDA3_CL_LC: 0.00696
-  response: 7E8056203BD0039
+    MAZDA3_CL_LC: 0.01208
+  response: 7E8056203BD0063
