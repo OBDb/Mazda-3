@@ -1,0 +1,11 @@
+command_id: 760.768.222B0B
+test_cases:
+- expected_values:
+    MAZDA3_YAW_RATE_SIG: 0
+  response: 76805622B0B0000
+- expected_values:
+    MAZDA3_YAW_RATE_SIG: -6
+  response: 76805622B0BFFE2
+- expected_values:
+    MAZDA3_YAW_RATE_SIG: -0.2
+  response: 76805622B0BFFFF
