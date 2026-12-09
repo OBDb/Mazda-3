@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     MAZDA3_BCM_STEER_ANG_ACT: 0
   response: '768056233021E78'
+- expected_values:
+    MAZDA3_BCM_STEER_ANG_ACT: 19.7
+  response: 768056233021F3D
+- expected_values:
+    MAZDA3_BCM_STEER_ANG_ACT: 21.7
+  response: 768056233021F51

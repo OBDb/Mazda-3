@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     MAZDA3_TP1_V: 0.765
   response: 7E80562091702FD
+- expected_values:
+    MAZDA3_TP1_V: 0.835
+  response: '7E8056209170343'
+- expected_values:
+    MAZDA3_TP1_V: 0.85
+  response: '7E8056209170352'
+- expected_values:
+    MAZDA3_TP1_V: 0.87
+  response: '7E8056209170366'

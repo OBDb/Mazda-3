@@ -1,5 +1,11 @@
 command_id: 720.728.2261B1
 test_cases:
 - expected_values:
+    MAZDA3_FUEL_LEVEL: 35
+  response: 728046261B123
+- expected_values:
+    MAZDA3_FUEL_LEVEL: 36
+  response: 728046261B124
+- expected_values:
     MAZDA3_FUEL_LEVEL: 37
   response: 728046261B125

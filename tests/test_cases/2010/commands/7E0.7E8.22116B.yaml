@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.22116B
 test_cases:
 - expected_values:
+    MAZDA3_IGN_TIM_CYL1: 0
+  response: 7E80562116B0000
+- expected_values:
+    MAZDA3_IGN_TIM_CYL1: 5.25
+  response: 7E80562116B0015
+- expected_values:
     MAZDA3_IGN_TIM_CYL1: 9.75
   response: 7E80562116B0027
+- expected_values:
+    MAZDA3_IGN_TIM_CYL1: 17.5
+  response: 7E80562116B0046

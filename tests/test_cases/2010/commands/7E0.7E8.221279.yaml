@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     MAZDA3_IAT_SENS_V: 2.61486
   response: '7E8056212790217'
+- expected_values:
+    MAZDA3_IAT_SENS_V: 2.64907
+  response: 7E805621279021E
+- expected_values:
+    MAZDA3_IAT_SENS_V: 2.65396
+  response: 7E805621279021F
+- expected_values:
+    MAZDA3_IAT_SENS_V: 2.65885
+  response: '7E8056212790220'

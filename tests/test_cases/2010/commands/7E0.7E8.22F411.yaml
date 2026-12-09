@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     MAZDA3_INT_SHUTTER_VLV_POS: 14.90196
   response: 7E80462F41126
+- expected_values:
+    MAZDA3_INT_SHUTTER_VLV_POS: 16.86275
+  response: 7E80462F4112B
+- expected_values:
+    MAZDA3_INT_SHUTTER_VLV_POS: 17.2549
+  response: 7E80462F4112C
+- expected_values:
+    MAZDA3_INT_SHUTTER_VLV_POS: 17.64706
+  response: 7E80462F4112D
