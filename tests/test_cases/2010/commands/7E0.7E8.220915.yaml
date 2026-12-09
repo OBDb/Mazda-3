@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220915
+test_cases:
+- expected_values:
+    MAZDA3_APP2_V: 0.414
+  response: 7E805620915019E

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22031A
+test_cases:
+- expected_values:
+    MAZDA3_VCT_INT_ERR: 0
+  response: 7E80562031A0000

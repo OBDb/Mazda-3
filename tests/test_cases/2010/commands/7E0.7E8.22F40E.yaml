@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F40E
+test_cases:
+- expected_values:
+    MAZDA3_IGN_ANG_BTDC: 10
+  response: 7E80462F40E94
