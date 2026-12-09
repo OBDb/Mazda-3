@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    MAZDA3_CYL_HEAD_T_7E0_2: 78
+  response: |-
+    7E80462F40576
+    7E90462F40576
+- expected_values:
+    MAZDA3_CYL_HEAD_T_7E0_2: 79
+  response: |-
+    7E80462F40577
+    7E90462F40577
+- expected_values:
+    MAZDA3_CYL_HEAD_T_7E0_2: 80
+  response: |-
+    7E90462F40578
+    7E80462F40578
