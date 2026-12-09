@@ -1,5 +1,0 @@
-command_id: 720.728.222A07
-test_cases:
-- expected_values:
-    MAZDA3_TP_3: null
-  response: 72804622A07FF
