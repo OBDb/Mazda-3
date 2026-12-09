@@ -1,14 +1,14 @@
 command_id: 760.768.223302
 test_cases:
 - expected_values:
-    MAZDA3_BCM_STEER_ANG_ACT: -137.1
-  response: 76805623302191D
+    MAZDA3_BCM_STEER_ANG_ACT: -260.7
+  response: '768056233021449'
 - expected_values:
-    MAZDA3_BCM_STEER_ANG_ACT: -33.2
-  response: 768056233021D2C
+    MAZDA3_BCM_STEER_ANG_ACT: -40.2
+  response: 768056233021CE6
 - expected_values:
-    MAZDA3_BCM_STEER_ANG_ACT: 0.1
-  response: '768056233021E79'
+    MAZDA3_BCM_STEER_ANG_ACT: -11.7
+  response: '768056233021E03'
 - expected_values:
-    MAZDA3_BCM_STEER_ANG_ACT: 3.2
-  response: '768056233021E98'
+    MAZDA3_BCM_STEER_ANG_ACT: 248.6
+  response: 76805623302282E

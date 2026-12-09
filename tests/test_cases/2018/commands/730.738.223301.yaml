@@ -4,8 +4,26 @@ test_cases:
     MAZDA3_STEER_WHL_ANG: 0
   response: '7380462330100'
 - expected_values:
+    MAZDA3_STEER_WHL_ANG: 4
+  response: '7380462330101'
+- expected_values:
     MAZDA3_STEER_WHL_ANG: 8
   response: '7380462330102'
+- expected_values:
+    MAZDA3_STEER_WHL_ANG: 12
+  response: '7380462330103'
+- expected_values:
+    MAZDA3_STEER_WHL_ANG: 16
+  response: '7380462330104'
+- expected_values:
+    MAZDA3_STEER_WHL_ANG: 24
+  response: '7380462330106'
+- expected_values:
+    MAZDA3_STEER_WHL_ANG: 44
+  response: 738046233010B
+- expected_values:
+    MAZDA3_STEER_WHL_ANG: 76
+  response: '7380462330113'
 - expected_values:
     MAZDA3_STEER_WHL_ANG: 108
   response: 738046233011B
