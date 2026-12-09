@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.388
+  response: 7E80562F442344C
+- expected_values:
+    MAZDA3_BAT_V_7E0: 14.078
+  response: 7E80562F44236FE
+- expected_values:
+    MAZDA3_BAT_V_7E0: 14.083
+  response: 7E80562F4423703

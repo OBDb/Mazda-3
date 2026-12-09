@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F44A
+test_cases:
+- expected_values:
+    MAZDA3_M3_APP_CAN: 7.84314
+  response: 7E80462F44A14
+- expected_values:
+    MAZDA3_M3_APP_CAN: 22.35294
+  response: 7E80462F44A39

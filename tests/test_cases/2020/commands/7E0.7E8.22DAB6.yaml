@@ -1,0 +1,9 @@
+command_id: 7E0.7E8.22DAB6
+test_cases:
+- expected_values:
+    MAZDA3_MIS_AVG_1: 9280
+    MAZDA3_MIS_AVG_2: 17
+    MAZDA3_MIS_AVG_3: 43038
+  response: |-
+    7E8100A62DAB6244000
+    7E82111A81E44000000
