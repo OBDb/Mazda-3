@@ -1,5 +1,14 @@
 command_id: 720.728.222A0D
 test_cases:
 - expected_values:
+    MAZDA3_TT_4: 13
+  response: 72804622A0D3F
+- expected_values:
+    MAZDA3_TT_4: 14
+  response: 72804622A0D40
+- expected_values:
+    MAZDA3_TT_4: 15
+  response: 72804622A0D41
+- expected_values:
     MAZDA3_TT_4: 22
   response: 72804622A0D48

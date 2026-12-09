@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     MAZDA3_RO2_V: 0
   response: 7E80562035F0000
+- expected_values:
+    MAZDA3_RO2_V: 0.73242
+  response: 7E80562035F02EE
+- expected_values:
+    MAZDA3_RO2_V: 0.75684
+  response: 7E80562035F0307

@@ -4,5 +4,26 @@ test_cases:
     MAZDA3_APP1_V: 0.41
   response: 7E805620914019A
 - expected_values:
+    MAZDA3_APP1_V: 0.415
+  response: 7E805620914019F
+- expected_values:
     MAZDA3_APP1_V: 0.435
   response: 7E80562091401B3
+- expected_values:
+    MAZDA3_APP1_V: 0.53
+  response: '7E8056209140212'
+- expected_values:
+    MAZDA3_APP1_V: 0.63
+  response: '7E8056209140276'
+- expected_values:
+    MAZDA3_APP1_V: 0.77
+  response: '7E8056209140302'
+- expected_values:
+    MAZDA3_APP1_V: 0.79
+  response: '7E8056209140316'
+- expected_values:
+    MAZDA3_APP1_V: 0.945
+  response: 7E80562091403B1
+- expected_values:
+    MAZDA3_APP1_V: 1.125
+  response: '7E8056209140465'

@@ -4,5 +4,14 @@ test_cases:
     MAZDA3_ACC_POS: 0
   response: 7E80462032B00
 - expected_values:
+    MAZDA3_ACC_POS: 4.5
+  response: 7E80462032B09
+- expected_values:
     MAZDA3_ACC_POS: 6
   response: 7E80462032B0C
+- expected_values:
+    MAZDA3_ACC_POS: 14.5
+  response: 7E80462032B1D
+- expected_values:
+    MAZDA3_ACC_POS: 20
+  response: 7E80462032B28

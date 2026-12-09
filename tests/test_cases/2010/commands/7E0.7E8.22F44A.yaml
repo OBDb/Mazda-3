@@ -3,3 +3,24 @@ test_cases:
 - expected_values:
     MAZDA3_M3_APP_CAN: 8.23529
   response: 7E80462F44A15
+- expected_values:
+    MAZDA3_M3_APP_CAN: 9.01961
+  response: 7E80462F44A17
+- expected_values:
+    MAZDA3_M3_APP_CAN: 10.98039
+  response: 7E80462F44A1C
+- expected_values:
+    MAZDA3_M3_APP_CAN: 15.29412
+  response: 7E80462F44A27
+- expected_values:
+    MAZDA3_M3_APP_CAN: 16.07843
+  response: 7E80462F44A29
+- expected_values:
+    MAZDA3_M3_APP_CAN: 17.2549
+  response: 7E80462F44A2C
+- expected_values:
+    MAZDA3_M3_APP_CAN: 18.03922
+  response: 7E80462F44A2E
+- expected_values:
+    MAZDA3_M3_APP_CAN: 25.4902
+  response: 7E80462F44A41

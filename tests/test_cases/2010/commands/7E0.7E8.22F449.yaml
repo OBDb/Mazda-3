@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     MAZDA3_M3_APP_ECM: 7.84314
   response: 7E80462F44914
+- expected_values:
+    MAZDA3_M3_APP_ECM: 10.19608
+  response: 7E80462F4491A
+- expected_values:
+    MAZDA3_M3_APP_ECM: 14.90196
+  response: 7E80462F44926
+- expected_values:
+    MAZDA3_M3_APP_ECM: 15.68627
+  response: 7E80462F44928
+- expected_values:
+    MAZDA3_M3_APP_ECM: 16.47059
+  response: 7E80462F4492A
+- expected_values:
+    MAZDA3_M3_APP_ECM: 25.09804
+  response: 7E80462F44940

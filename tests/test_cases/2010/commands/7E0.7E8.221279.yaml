@@ -1,17 +1,8 @@
 command_id: 7E0.7E8.221279
 test_cases:
 - expected_values:
-    MAZDA3_IAT_SENS_V: 2.60508
-  response: '7E8056212790215'
+    MAZDA3_IAT_SENS_V: 2.6002
+  response: '7E8056212790214'
 - expected_values:
-    MAZDA3_IAT_SENS_V: 2.61486
-  response: '7E8056212790217'
-- expected_values:
-    MAZDA3_IAT_SENS_V: 2.64907
-  response: 7E805621279021E
-- expected_values:
-    MAZDA3_IAT_SENS_V: 2.65396
-  response: 7E805621279021F
-- expected_values:
-    MAZDA3_IAT_SENS_V: 2.65885
-  response: '7E8056212790220'
+    MAZDA3_IAT_SENS_V: 2.66373
+  response: '7E8056212790221'

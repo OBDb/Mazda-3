@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.22091A
 test_cases:
 - expected_values:
+    MAZDA3_ETC_DSD_DEG: 11.2207
+  response: 7E80562091A1671
+- expected_values:
     MAZDA3_ETC_DSD_DEG: 12
   response: 7E80562091A1800
 - expected_values:
-    MAZDA3_ETC_DSD_DEG: 13.85352
-  response: 7E80562091A1BB5
+    MAZDA3_ETC_DSD_DEG: 15.98242
+  response: 7E80562091A1FF7
 - expected_values:
-    MAZDA3_ETC_DSD_DEG: 13.88086
-  response: 7E80562091A1BC3
-- expected_values:
-    MAZDA3_ETC_DSD_DEG: 14.06641
-  response: 7E80562091A1C22
+    MAZDA3_ETC_DSD_DEG: 23.88086
+  response: 7E80562091A2FC3
