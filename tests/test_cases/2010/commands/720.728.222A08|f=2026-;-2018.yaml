@@ -1,0 +1,20 @@
+command_id: 720.728.222A08|f=2026-;-2018
+test_cases:
+- expected_values:
+    MAZDA3_TP_4: 1.7849
+  response: 72804622A0882
+- expected_values:
+    MAZDA3_TP_4: 1.79863
+  response: 72804622A0883
+- expected_values:
+    MAZDA3_TP_4: 1.81236
+  response: 72804622A0884
+- expected_values:
+    MAZDA3_TP_4: 1.82609
+  response: 72804622A0885
+- expected_values:
+    MAZDA3_TP_4: 1.83982
+  response: 72804622A0886
+- expected_values:
+    MAZDA3_TP_4: 1.88101
+  response: 72804622A0889
