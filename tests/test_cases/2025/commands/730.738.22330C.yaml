@@ -1,0 +1,8 @@
+command_id: 730.738.22330C
+test_cases:
+- expected_values:
+    MAZDA3_STEER_SHFT_TQ: -3.9
+  response: 7380462330C58
+- expected_values:
+    MAZDA3_STEER_SHFT_TQ: 2.6
+  response: 7380462330C99
