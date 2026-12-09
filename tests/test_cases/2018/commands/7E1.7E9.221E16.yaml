@@ -1,0 +1,14 @@
+command_id: 7E1.7E9.221E16
+test_cases:
+- expected_values:
+    MAZDA3_ACT_GEAR_RAT: 1
+  response: 7E905621E161000
+- expected_values:
+    MAZDA3_ACT_GEAR_RAT: 1.45215
+  response: 7E905621E16173C
+- expected_values:
+    MAZDA3_ACT_GEAR_RAT: 2.02271
+  response: 7E905621E16205D
+- expected_values:
+    MAZDA3_ACT_GEAR_RAT: 3.55273
+  response: 7E905621E1638D8

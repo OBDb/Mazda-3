@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     MAF: 0
   response: '7E80441100000'
+- expected_values:
+    MAF: 6.09
+  response: '7E80441100261'
+- expected_values:
+    MAF: 6.27
+  response: '7E80441100273'
+- expected_values:
+    MAF: 6.44
+  response: '7E80441100284'

@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     MAZDA3_ENG_LOAD_ACT: 0
   response: 7E80562F4430000
+- expected_values:
+    MAZDA3_ENG_LOAD_ACT: 17.64706
+  response: 7E80562F443002D
+- expected_values:
+    MAZDA3_ENG_LOAD_ACT: 19.60784
+  response: 7E80562F4430032
+- expected_values:
+    MAZDA3_ENG_LOAD_ACT: 21.56863
+  response: 7E80562F4430037

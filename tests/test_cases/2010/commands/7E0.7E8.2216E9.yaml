@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     MAZDA3_GEN_V: 0
   response: 7E8056216E90000
+- expected_values:
+    MAZDA3_GEN_V: 15
+  response: 7E8056216E90078
+- expected_values:
+    MAZDA3_GEN_V: 15.125
+  response: 7E8056216E90079

@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     MAZDA3_APP2_V: 0.414
   response: 7E805620915019E
+- expected_values:
+    MAZDA3_APP2_V: 0.415
+  response: 7E805620915019F
+- expected_values:
+    MAZDA3_APP2_V: 0.618
+  response: 7E805620915026A

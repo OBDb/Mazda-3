@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MAZDA3_BAROMETRIC_P: 102
   response: 7E80462F43366
+- expected_values:
+    MAZDA3_BAROMETRIC_P: 103
+  response: 7E80462F43367
