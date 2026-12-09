@@ -1,11 +1,8 @@
 command_id: 733.73B.22D111
 test_cases:
 - expected_values:
-    MAZDA3_733_V_SUP: 12.4
-  response: 73B0462D1117C
+    MAZDA3_733_V_SUP: 12.1
+  response: 73B0462D11179
 - expected_values:
-    MAZDA3_733_V_SUP: 14
-  response: 73B0462D1118C
-- expected_values:
-    MAZDA3_733_V_SUP: 14.1
-  response: 73B0462D1118D
+    MAZDA3_733_V_SUP: 14.2
+  response: 73B0462D1118E
