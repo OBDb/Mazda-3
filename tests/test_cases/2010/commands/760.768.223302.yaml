@@ -1,0 +1,5 @@
+command_id: 760.768.223302
+test_cases:
+- expected_values:
+    MAZDA3_BCM_STEER_ANG_ACT: 0
+  response: '768056233021E78'

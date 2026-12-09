@@ -1,0 +1,5 @@
+command_id: 720.728.222A0C
+test_cases:
+- expected_values:
+    MAZDA3_TT_3: 19
+  response: 72804622A0C45
