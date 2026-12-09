@@ -10,5 +10,5 @@ test_cases:
     MAZDA3_BAT_V_7E0: 13.568
   response: 7E80562F4423500
 - expected_values:
-    MAZDA3_BAT_V_7E0: 13.899
-  response: 7E80562F442364B
+    MAZDA3_BAT_V_7E0: 13.826
+  response: 7E80562F4423602
