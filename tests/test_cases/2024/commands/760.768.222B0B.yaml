@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     MAZDA3_YAW_RATE_SIG: 3.8
   response: 76805622B0B0013
+- expected_values:
+    MAZDA3_YAW_RATE_SIG: -0.2
+  response: 76805622B0BFFFF

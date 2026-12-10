@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     MAZDA3_AAT_7E0: 3
   response: 7E80462F4462B
+- expected_values:
+    MAZDA3_AAT_7E0: 7
+  response: 7E80462F4462F
+- expected_values:
+    MAZDA3_AAT_7E0: 9
+  response: 7E80462F44631
+- expected_values:
+    MAZDA3_AAT_7E0: 10
+  response: 7E80462F44632
+- expected_values:
+    MAZDA3_AAT_7E0: 11
+  response: 7E80462F44633

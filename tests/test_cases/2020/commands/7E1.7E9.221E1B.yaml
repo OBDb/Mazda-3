@@ -7,5 +7,5 @@ test_cases:
     MAZDA3_SLAVE_T: 1535
   response: 7E905621E1B05FF
 - expected_values:
-    MAZDA3_SLAVE_T: 15139
-  response: 7E905621E1B3B23
+    MAZDA3_SLAVE_T: 15491
+  response: 7E905621E1B3C83

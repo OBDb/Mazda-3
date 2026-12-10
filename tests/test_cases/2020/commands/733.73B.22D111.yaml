@@ -4,17 +4,5 @@ test_cases:
     MAZDA3_733_V_SUP: 13.5
   response: 73B0462D11187
 - expected_values:
-    MAZDA3_733_V_SUP: 14.2
-  response: 73B0462D1118E
-- expected_values:
-    MAZDA3_733_V_SUP: 14.3
-  response: 73B0462D1118F
-- expected_values:
-    MAZDA3_733_V_SUP: 14.4
-  response: 73B0462D11190
-- expected_values:
-    MAZDA3_733_V_SUP: 14.5
-  response: 73B0462D11191
-- expected_values:
-    MAZDA3_733_V_SUP: 14.6
-  response: 73B0462D11192
+    MAZDA3_733_V_SUP: 14.8
+  response: 73B0462D11194
