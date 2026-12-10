@@ -4,5 +4,5 @@ test_cases:
     MAZDA3_CYL_HEAD_T_7E0_2: 47
   response: 7E80462F40557
 - expected_values:
-    MAZDA3_CYL_HEAD_T_7E0_2: 91
-  response: 7E80462F40583
+    MAZDA3_CYL_HEAD_T_7E0_2: 94
+  response: 7E80462F40586

@@ -4,5 +4,8 @@ test_cases:
     MAZDA3_STEER_WHL_ANG: 0
   response: '7380462330100'
 - expected_values:
+    MAZDA3_STEER_WHL_ANG: 104
+  response: 738046233011A
+- expected_values:
     MAZDA3_STEER_WHL_ANG: 108
   response: 738046233011B
