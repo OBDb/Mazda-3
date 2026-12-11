@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F423
+test_cases:
+- expected_values:
+    MAZDA3_FUEL_P: 28900
+  response: 7E80562F4230121
+- expected_values:
+    MAZDA3_FUEL_P: 120200
+  response: 7E80562F42304B2
+- expected_values:
+    MAZDA3_FUEL_P: 140300
+  response: 7E80562F423057B
