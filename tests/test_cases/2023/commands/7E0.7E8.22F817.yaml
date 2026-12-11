@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F817
+test_cases:
+- expected_values:
+    MAZDA3_TOT_DIST_LIFETIME: 872097.6
+  response: |-
+    7E8101362F817000212
+    7E82150008512500000
+    7E822327600089E3B00
