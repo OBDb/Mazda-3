@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222028
+test_cases:
+- expected_values:
+    MAZDA3_BRAKE_BOOSTER_P: 7.75
+  response: '7E8056220280307'
+- expected_values:
+    MAZDA3_BRAKE_BOOSTER_P: 7.84
+  response: '7E8056220280310'
