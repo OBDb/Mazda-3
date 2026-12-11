@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22F449
+test_cases:
+- expected_values:
+    MAZDA3_M3_APP_ECM: 15.29412
+  response: 7E80462F44927
+- expected_values:
+    MAZDA3_M3_APP_ECM: 24.70588
+  response: 7E80462F4493F
+- expected_values:
+    MAZDA3_M3_APP_ECM: 27.45098
+  response: 7E80462F44946
+- expected_values:
+    MAZDA3_M3_APP_ECM: 29.80392
+  response: 7E80462F4494C
+- expected_values:
+    MAZDA3_M3_APP_ECM: 31.37255
+  response: 7E80462F44950
+- expected_values:
+    MAZDA3_M3_APP_ECM: 32.94118
+  response: 7E80462F44954
+- expected_values:
+    MAZDA3_M3_APP_ECM: 34.11765
+  response: 7E80462F44957
+- expected_values:
+    MAZDA3_M3_APP_ECM: 36.86275
+  response: 7E80462F4495E
