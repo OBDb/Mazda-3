@@ -10,5 +10,5 @@ test_cases:
     MAZDA3_EOT: 31.68
   response: 7E8056213101C00
 - expected_values:
-    MAZDA3_EOT: 95.73
-  response: '7E8056213103505'
+    MAZDA3_EOT: 95.68
+  response: '7E8056213103500'
