@@ -4,11 +4,11 @@ test_cases:
     MAZDA3_FUEL_P: 28900
   response: 7E80562F4230121
 - expected_values:
-    MAZDA3_FUEL_P: 50800
-  response: 7E80562F42301FC
+    MAZDA3_FUEL_P: 51100
+  response: 7E80562F42301FF
 - expected_values:
-    MAZDA3_FUEL_P: 77500
-  response: 7E80562F4230307
+    MAZDA3_FUEL_P: 77100
+  response: 7E80562F4230303
 - expected_values:
-    MAZDA3_FUEL_P: 170800
-  response: 7E80562F42306AC
+    MAZDA3_FUEL_P: 159500
+  response: 7E80562F423063B
