@@ -4,3 +4,7 @@ test_cases:
     MAZDA3_GLOW_PLUG_CMD_STAT: -4
     MAZDA3_LOW_OIL_P_SWITCH: 0
   response: '7E80762041600000000'
+- expected_values:
+    MAZDA3_GLOW_PLUG_CMD_STAT: -4
+    MAZDA3_LOW_OIL_P_SWITCH: 0
+  response: '7E80762041600002000'
