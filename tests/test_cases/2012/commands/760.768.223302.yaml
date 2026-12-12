@@ -10,5 +10,5 @@ test_cases:
     MAZDA3_BCM_STEER_ANG_ACT: 91.9
   response: 76805623302220F
 - expected_values:
-    MAZDA3_BCM_STEER_ANG_ACT: 240.9
-  response: '7680562330227E1'
+    MAZDA3_BCM_STEER_ANG_ACT: 376.9
+  response: 768056233022D31
