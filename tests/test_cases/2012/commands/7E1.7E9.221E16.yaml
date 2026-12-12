@@ -1,29 +1,14 @@
 command_id: 7E1.7E9.221E16
 test_cases:
 - expected_values:
-    MAZDA3_ACT_GEAR_RAT: 0.70825
-  response: 7E905621E160B55
+    MAZDA3_ACT_GEAR_RAT: 0.59937
+  response: 7E905621E160997
 - expected_values:
-    MAZDA3_ACT_GEAR_RAT: 0.7085
-  response: 7E905621E160B56
-- expected_values:
-    MAZDA3_ACT_GEAR_RAT: 0.71411
-  response: 7E905621E160B6D
+    MAZDA3_ACT_GEAR_RAT: 0.74731
+  response: 7E905621E160BF5
 - expected_values:
     MAZDA3_ACT_GEAR_RAT: 1
   response: 7E905621E161000
 - expected_values:
-    MAZDA3_ACT_GEAR_RAT: 1.45239
-  response: 7E905621E16173D
-- expected_values:
-    MAZDA3_ACT_GEAR_RAT: 2.02271
-  response: 7E905621E16205D
-- expected_values:
-    MAZDA3_ACT_GEAR_RAT: 2.13428
-  response: 7E905621E162226
-- expected_values:
-    MAZDA3_ACT_GEAR_RAT: 2.34229
-  response: 7E905621E16257A
-- expected_values:
-    MAZDA3_ACT_GEAR_RAT: 3.55273
-  response: 7E905621E1638D8
+    MAZDA3_ACT_GEAR_RAT: 3.89355
+  response: 7E905621E163E4C
