@@ -4,5 +4,5 @@ test_cases:
     MAZDA3_M3_APP_CAN: 7.45098
   response: 7E80462F44A13
 - expected_values:
-    MAZDA3_M3_APP_CAN: 25.09804
-  response: 7E80462F44A40
+    MAZDA3_M3_APP_CAN: 27.05882
+  response: 7E80462F44A45
