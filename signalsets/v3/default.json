@@ -927,7 +927,7 @@
   "signals": [
     {"id": "MAZDA3_TCC_SLIP_DES", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Desired torque converter slip"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2028"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2028"}, "freq": 0.25, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2019, 2020, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "MAZDA3_BRAKE_BOOSTER_P", "path": "Control", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "kilopascal" }, "name": "Brake booster pressure"}
   ]},
