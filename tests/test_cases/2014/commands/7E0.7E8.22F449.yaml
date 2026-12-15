@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.22F449
+test_cases:
+- expected_values:
+    MAZDA3_M3_APP_ECM: 28.23529
+  response: |-
+    7E90462F44948
+    7E80462F44948
