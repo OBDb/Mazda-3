@@ -1070,7 +1070,7 @@
   "signals": [
     {"id": "MAZDA3_CAT_TEMP", "path": "Engine", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Catalyst temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F442"}, "freq": 5, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2014, 2015, 2016, 2017, 2019, 2021, 2022], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F442"}, "freq": 5, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2015, 2016, 2017, 2019, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "MAZDA3_BAT_V_7E0", "path": "Battery", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Battery voltage"}
   ]},
