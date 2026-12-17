@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     MAZDA3_DIST_DTC_CLR: 4229
   response: 7E80562F4311085
+- expected_values:
+    MAZDA3_DIST_DTC_CLR: 4272
+  response: 7E80562F43110B0
