@@ -19,5 +19,8 @@ test_cases:
     MAZDA3_FUEL_LEVEL: 39
   response: 728046261B127
 - expected_values:
+    MAZDA3_FUEL_LEVEL: 47
+  response: 728046261B12F
+- expected_values:
     MAZDA3_FUEL_LEVEL: 50
   response: 728046261B132
