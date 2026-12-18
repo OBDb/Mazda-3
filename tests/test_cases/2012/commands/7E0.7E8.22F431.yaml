@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22F431
 test_cases:
 - expected_values:
+    MAZDA3_DIST_DTC_CLR: 19
+  response: 7E80562F4310013
+- expected_values:
+    MAZDA3_DIST_DTC_CLR: 32
+  response: 7E80562F4310020
+- expected_values:
     MAZDA3_DIST_DTC_CLR: 2727
   response: 7E80562F4310AA7
 - expected_values:
