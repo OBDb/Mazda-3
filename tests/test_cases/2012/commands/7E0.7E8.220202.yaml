@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MAZDA3_DTC_CNTD: 0
   response: '7E80462020200'
+- expected_values:
+    MAZDA3_DTC_CNTD: 2
+  response: '7E80462020202'
