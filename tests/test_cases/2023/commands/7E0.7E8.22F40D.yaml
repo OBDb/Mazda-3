@@ -1,6 +1,23 @@
 command_id: 7E0.7E8.22F40D
 test_cases:
 - expected_values:
+    MAZDA3_VSS: 19
+  response: |-
+    22F40D
+    7E80462F40D13
+- expected_values:
+    MAZDA3_VSS: 0
+  response: '7E8 04 62 F4 0D 00 '
+- expected_values:
+    MAZDA3_VSS: 0
+  response: "7E8 04 62 F4 0D 00 \n7E9 04 62 F4 0D 00 "
+- expected_values:
+    MAZDA3_VSS: 1
+  response: '7E8 04 62 F4 0D 01 '
+- expected_values:
+    MAZDA3_VSS: 16
+  response: '7E8 04 62 F4 0D 10 '
+- expected_values:
     MAZDA3_VSS: 0
   response: 7E80462F40D00
 - expected_values:

@@ -1,6 +1,20 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
+    MAZDA3_FLI: 79.60784
+  response: |-
+    22F42F
+    7E80462F42FCB
+- expected_values:
+    MAZDA3_FLI: 60
+  response: '7E8 04 62 F4 2F 99 '
+- expected_values:
+    MAZDA3_FLI: 66.66667
+  response: '7E8 04 62 F4 2F AA '
+- expected_values:
+    MAZDA3_FLI: 83.52941
+  response: '7E8 04 62 F4 2F D5 '
+- expected_values:
     MAZDA3_FLI: 7.45098
   response: 7E80462F42F13
 - expected_values:
