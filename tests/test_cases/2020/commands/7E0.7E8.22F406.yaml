@@ -4,5 +4,5 @@ test_cases:
     MAZDA3_STFT: -22.65625
   response: 7E80462F40663
 - expected_values:
-    MAZDA3_STFT: 24.21875
-  response: 7E80462F4069F
+    MAZDA3_STFT: 25
+  response: 7E80462F406A0
