@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F462|f=2019-
+test_cases:
+- expected_values:
+    MAZDA3_PCM_ACT_ENG_PCT_TRQ: 8
+  response: 7E80462F46285

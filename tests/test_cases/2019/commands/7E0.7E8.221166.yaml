@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221166
+test_cases:
+- expected_values:
+    MAZDA3_EVAP_PURGE_CMD: 15.64026
+  response: '7E8056211661405'
+- expected_values:
+    MAZDA3_EVAP_PURGE_CMD: 15.92102
+  response: '7E8056211661461'
