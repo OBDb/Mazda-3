@@ -1,6 +1,18 @@
 command_id: 7E0.7E8.22F404
 test_cases:
 - expected_values:
+    MAZDA3_ENG_LOAD_PCT: 26.27451
+  response: '7E8 04 62 F4 04 43 '
+- expected_values:
+    MAZDA3_ENG_LOAD_PCT: 29.41176
+  response: '7E8 04 62 F4 04 4B '
+- expected_values:
+    MAZDA3_ENG_LOAD_PCT: 44.31373
+  response: '7E8 04 62 F4 04 71 '
+- expected_values:
+    MAZDA3_ENG_LOAD_PCT: 63.92157
+  response: '7E8 04 62 F4 04 A3 '
+- expected_values:
     MAZDA3_ENG_LOAD_PCT: 7.45098
   response: 7E80462F40413
 - expected_values:

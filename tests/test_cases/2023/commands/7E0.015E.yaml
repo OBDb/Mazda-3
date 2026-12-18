@@ -4,6 +4,12 @@ test_cases:
     FUEL_RATE: 1.1
   response: "015E1\n7E8 04 41 5E 00 16 "
 - expected_values:
+    FUEL_RATE: 1.5
+  response: '7E8 04 41 5E 00 1E '
+- expected_values:
+    FUEL_RATE: 1.6
+  response: '7E8 04 41 5E 00 20 '
+- expected_values:
     FUEL_RATE: 0
   response: 7E804415E0000
 - expected_values:

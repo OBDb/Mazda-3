@@ -1,6 +1,17 @@
 command_id: 7E0.7E8.22F406
 test_cases:
 - expected_values:
+    MAZDA3_STFT: 0.78125
+  response: |-
+    22F406
+    7E80462F40681
+- expected_values:
+    MAZDA3_STFT: -1.5625
+  response: '7E8 04 62 F4 06 7E '
+- expected_values:
+    MAZDA3_STFT: 0
+  response: '7E8 04 62 F4 06 80 '
+- expected_values:
     MAZDA3_STFT: -16.40625
   response: 7E80462F4066B
 - expected_values:

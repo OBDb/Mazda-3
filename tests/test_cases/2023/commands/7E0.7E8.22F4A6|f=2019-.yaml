@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22F4A6|f=2019-
 test_cases:
 - expected_values:
+    MAZDA3_PCM_VEH_ODO: 54616.4
+  response: '7E8 07 62 F4 A6 00 08 55 74 '
+- expected_values:
+    MAZDA3_PCM_VEH_ODO: 54617.1
+  response: '7E8 07 62 F4 A6 00 08 55 7B '
+- expected_values:
     MAZDA3_PCM_VEH_ODO: 36942.2
   response: 7E80762F4A60005A30E
 - expected_values:

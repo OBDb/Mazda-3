@@ -1,6 +1,14 @@
 command_id: 726.72E.22D929|f=2019-
 test_cases:
 - expected_values:
+    MAZDA3_TT_RR: 27
+  response: |-
+    22D929
+    72E0462D9294D
+- expected_values:
+    MAZDA3_TT_RR: 27
+  response: '72E 04 62 D9 29 4D '
+- expected_values:
     MAZDA3_TT_RR: 6
   response: 72E0462D92938
 - expected_values:

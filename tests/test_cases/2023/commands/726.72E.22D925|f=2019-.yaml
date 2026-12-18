@@ -1,6 +1,17 @@
 command_id: 726.72E.22D925|f=2019-
 test_cases:
 - expected_values:
+    MAZDA3_TP_RR: 36.4
+  response: |-
+    22D925
+    72E0462D925B6
+- expected_values:
+    MAZDA3_TP_RR: 36.4
+  response: '72E 04 62 D9 25 B6 '
+- expected_values:
+    MAZDA3_TP_RR: 36.6
+  response: '72E 04 62 D9 25 B7 '
+- expected_values:
     MAZDA3_TP_RR: 28.2
   response: 72E0462D9258D
 - expected_values:
