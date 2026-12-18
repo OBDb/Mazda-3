@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2203B9|f=2019-
+test_cases:
+- expected_values:
+    MAZDA3_COOLING_FAN_DUTY: 48.00183
+  response: 7E8056203B93D71

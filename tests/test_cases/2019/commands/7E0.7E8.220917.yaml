@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220917
+test_cases:
+- expected_values:
+    MAZDA3_TP1_V: 0.562
+  response: '7E8056209170232'
+- expected_values:
+    MAZDA3_TP1_V: 0.567
+  response: '7E8056209170237'
