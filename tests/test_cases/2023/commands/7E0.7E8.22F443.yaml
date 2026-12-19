@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22F443
 test_cases:
 - expected_values:
+    MAZDA3_ENG_LOAD_ACT: 20
+  response: '7E8 05 62 F4 43 00 33 '
+- expected_values:
+    MAZDA3_ENG_LOAD_ACT: 21.17647
+  response: '7E8 05 62 F4 43 00 36 '
+- expected_values:
     MAZDA3_ENG_LOAD_ACT: 10.98039
   response: 7E80562F443001C
 - expected_values:

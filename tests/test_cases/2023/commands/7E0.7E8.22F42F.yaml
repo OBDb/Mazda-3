@@ -6,8 +6,8 @@ test_cases:
     22F42F
     7E80462F42FCB
 - expected_values:
-    MAZDA3_FLI: 60
-  response: '7E8 04 62 F4 2F 99 '
+    MAZDA3_FLI: 50.58824
+  response: '7E8 04 62 F4 2F 81 '
 - expected_values:
     MAZDA3_FLI: 66.66667
   response: '7E8 04 62 F4 2F AA '
