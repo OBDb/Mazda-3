@@ -9,6 +9,9 @@ test_cases:
     MAZDA3_TT_RR: 27
   response: '72E 04 62 D9 29 4D '
 - expected_values:
+    MAZDA3_TT_RR: 28
+  response: '72E 04 62 D9 29 4E '
+- expected_values:
     MAZDA3_TT_RR: 6
   response: 72E0462D92938
 - expected_values:
