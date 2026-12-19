@@ -4,5 +4,8 @@ test_cases:
     MAZDA3_ENG_LOAD_PCT: 18.43137
   response: 7E80462F4042F
 - expected_values:
+    MAZDA3_ENG_LOAD_PCT: 21.17647
+  response: 7E80462F40436
+- expected_values:
     MAZDA3_ENG_LOAD_PCT: 36.07843
   response: 7E80462F4045C

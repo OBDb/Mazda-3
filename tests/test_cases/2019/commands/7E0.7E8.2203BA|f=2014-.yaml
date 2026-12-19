@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     MAZDA3_AAT_V: 3.26979
   response: 7E8056203BA029D
+- expected_values:
+    MAZDA3_AAT_V: 3.3871
+  response: 7E8056203BA02B5
