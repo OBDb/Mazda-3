@@ -1,11 +1,11 @@
 command_id: 7E1.7E9.221EE4
 test_cases:
 - expected_values:
-    MAZDA3_TQ_ACT: -7
-  response: 7E905621EE4FEA2
+    MAZDA3_TQ_ACT: 6
+  response: 7E905621EE4012C
 - expected_values:
-    MAZDA3_TQ_ACT: -6
-  response: 7E905621EE4FED4
+    MAZDA3_TQ_ACT: 133
+  response: 7E905621EE419FA
 - expected_values:
     MAZDA3_TQ_ACT: -5
   response: 7E905621EE4FF06

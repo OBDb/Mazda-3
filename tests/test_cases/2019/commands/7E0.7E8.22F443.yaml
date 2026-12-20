@@ -7,5 +7,11 @@ test_cases:
     MAZDA3_ENG_LOAD_ACT: 14.90196
   response: 7E80562F4430026
 - expected_values:
+    MAZDA3_ENG_LOAD_ACT: 19.21569
+  response: 7E80562F4430031
+- expected_values:
+    MAZDA3_ENG_LOAD_ACT: 20
+  response: 7E80562F4430033
+- expected_values:
     MAZDA3_ENG_LOAD_ACT: 22.7451
   response: 7E80562F443003A

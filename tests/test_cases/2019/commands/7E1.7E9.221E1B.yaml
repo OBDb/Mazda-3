@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     MAZDA3_SLAVE_T: 0
   response: 7E905621E1B0000
+- expected_values:
+    MAZDA3_SLAVE_T: 4791
+  response: 7E905621E1B12B7
+- expected_values:
+    MAZDA3_SLAVE_T: 7185
+  response: 7E905621E1B1C11
+- expected_values:
+    MAZDA3_SLAVE_T: 8047
+  response: 7E905621E1B1F6F
+- expected_values:
+    MAZDA3_SLAVE_T: 8164
+  response: 7E905621E1B1FE4
+- expected_values:
+    MAZDA3_SLAVE_T: 12802
+  response: 7E905621E1B3202
+- expected_values:
+    MAZDA3_SLAVE_T: 14929
+  response: 7E905621E1B3A51
