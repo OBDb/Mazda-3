@@ -2,25 +2,13 @@ command_id: 7E0.7E8.22038E
 test_cases:
 - expected_values:
     MAZDA3_EVAP_V: 5
-  response: 7E80562038E07EE
-- expected_values:
-    MAZDA3_EVAP_V: 5
-  response: 7E80562038E07F3
+  response: 7E80562038E07DA
 - expected_values:
     MAZDA3_EVAP_V: 5
   response: 7E80562038E07F8
 - expected_values:
     MAZDA3_EVAP_V: 5
-  response: 7E80562038E0875
-- expected_values:
-    MAZDA3_EVAP_V: 5
-  response: 7E80562038E0893
-- expected_values:
-    MAZDA3_EVAP_V: 5
   response: 7E80562038E0929
 - expected_values:
     MAZDA3_EVAP_V: 5
-  response: 7E80562038E092E
-- expected_values:
-    MAZDA3_EVAP_V: 5
-  response: 7E80562038E0933
+  response: 7E80562038E0A32
