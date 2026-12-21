@@ -1,0 +1,14 @@
+command_id: 7E1.7E9.221E1B
+test_cases:
+- expected_values:
+    MAZDA3_SLAVE_T: 266
+  response: 7E905621E1B010A
+- expected_values:
+    MAZDA3_SLAVE_T: 13814
+  response: 7E905621E1B35F6
+- expected_values:
+    MAZDA3_SLAVE_T: 13832
+  response: 7E905621E1B3608
+- expected_values:
+    MAZDA3_SLAVE_T: 14815
+  response: 7E905621E1B39DF
