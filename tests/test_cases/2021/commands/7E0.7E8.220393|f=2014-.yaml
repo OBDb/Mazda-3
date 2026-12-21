@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220393|f=2014-
 test_cases:
 - expected_values:
-    MAZDA3_AC_P: 266.86946
-  response: '7E8056203930398'
+    MAZDA3_AC_P: 122.12178
+  response: 7E80562039301A5
 - expected_values:
     MAZDA3_AC_P: 301.09837
   response: 7E805620393040E

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.947
+  response: 7E80562F442367B
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.949
+  response: 7E80562F442367D
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.951
+  response: 7E80562F442367F
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.953
+  response: 7E80562F4423681
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.954
+  response: 7E80562F4423682
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.955
+  response: 7E80562F4423683
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.957
+  response: 7E80562F4423685
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.959
+  response: 7E80562F4423687
+- expected_values:
+    MAZDA3_BAT_V_7E0: 13.96
+  response: 7E80562F4423688
