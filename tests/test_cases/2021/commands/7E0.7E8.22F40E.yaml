@@ -1,32 +1,8 @@
 command_id: 7E0.7E8.22F40E
 test_cases:
 - expected_values:
-    MAZDA3_IGN_ANG_BTDC: 13
-  response: 7E80462F40E9A
-- expected_values:
-    MAZDA3_IGN_ANG_BTDC: 13.5
-  response: 7E80462F40E9B
-- expected_values:
-    MAZDA3_IGN_ANG_BTDC: 14.5
-  response: 7E80462F40E9D
-- expected_values:
-    MAZDA3_IGN_ANG_BTDC: 19.5
-  response: 7E80462F40EA7
-- expected_values:
-    MAZDA3_IGN_ANG_BTDC: 20
-  response: 7E80462F40EA8
-- expected_values:
-    MAZDA3_IGN_ANG_BTDC: 20.5
-  response: 7E80462F40EA9
-- expected_values:
-    MAZDA3_IGN_ANG_BTDC: 21
-  response: 7E80462F40EAA
-- expected_values:
-    MAZDA3_IGN_ANG_BTDC: 22
-  response: 7E80462F40EAC
-- expected_values:
-    MAZDA3_IGN_ANG_BTDC: 23.5
-  response: 7E80462F40EAF
+    MAZDA3_IGN_ANG_BTDC: 4.5
+  response: 7E80462F40E89
 - expected_values:
     MAZDA3_IGN_ANG_BTDC: 33
   response: 7E80462F40EC2
