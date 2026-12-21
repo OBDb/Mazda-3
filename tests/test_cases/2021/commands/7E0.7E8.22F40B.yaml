@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F40B
 test_cases:
 - expected_values:
-    MAZDA3_MAP_7E0: 2.90078
-  response: 7E80462F40B14
+    MAZDA3_MAP_7E0: 2.32062
+  response: 7E80462F40B10
 - expected_values:
     MAZDA3_MAP_7E0: 14.50389
   response: 7E80462F40B64
