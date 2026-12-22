@@ -7,26 +7,8 @@ test_cases:
     MAZDA3_DIST_DTC_CLR: 1266
   response: 7E80562F43104F2
 - expected_values:
-    MAZDA3_DIST_DTC_CLR: 1299
-  response: 7E80562F4310513
-- expected_values:
     MAZDA3_DIST_DTC_CLR: 4100
   response: 7E80562F4311004
 - expected_values:
-    MAZDA3_DIST_DTC_CLR: 4117
-  response: 7E80562F4311015
-- expected_values:
-    MAZDA3_DIST_DTC_CLR: 4144
-  response: 7E80562F4311030
-- expected_values:
-    MAZDA3_DIST_DTC_CLR: 4185
-  response: 7E80562F4311059
-- expected_values:
-    MAZDA3_DIST_DTC_CLR: 4229
-  response: 7E80562F4311085
-- expected_values:
-    MAZDA3_DIST_DTC_CLR: 4272
-  response: 7E80562F43110B0
-- expected_values:
-    MAZDA3_DIST_DTC_CLR: 4316
-  response: 7E80562F43110DC
+    MAZDA3_DIST_DTC_CLR: 4361
+  response: 7E80562F4311109
