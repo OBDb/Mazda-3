@@ -1,8 +1,8 @@
 command_id: 726.72E.22D928|f=2019-
 test_cases:
 - expected_values:
-    MAZDA3_TT_RL: 0
-  response: 72E0462D92832
+    MAZDA3_TT_RL: -3
+  response: 72E0462D9282F
 - expected_values:
     MAZDA3_TT_RL: 45
   response: 72E0462D9285F
