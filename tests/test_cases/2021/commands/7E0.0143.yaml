@@ -1,8 +1,8 @@
 command_id: 7E0.0143
 test_cases:
 - expected_values:
-    LOAD_ABS: 11.37255
-  response: 7E8044143001D
+    LOAD_ABS: 10.19608
+  response: 7E8044143001A
 - expected_values:
-    LOAD_ABS: 47.45098
-  response: '7E80441430079'
+    LOAD_ABS: 51.76471
+  response: '7E80441430084'
