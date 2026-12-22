@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.221E1C
 test_cases:
 - expected_values:
-    MAZDA3_TRANS_T_V6: 10.625
-  response: 7E905621E1C00AA
+    MAZDA3_TRANS_T_V6: 5.875
+  response: 7E905621E1C005E
 - expected_values:
     MAZDA3_TRANS_T_V6: 64
   response: 7E905621E1C0400
