@@ -4,5 +4,5 @@ test_cases:
     MAZDA3_MAP_7E0: 2.32062
   response: 7E80462F40B10
 - expected_values:
-    MAZDA3_MAP_7E0: 14.06878
-  response: 7E80462F40B61
+    MAZDA3_MAP_7E0: 14.35886
+  response: 7E80462F40B63
