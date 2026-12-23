@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22F433
 test_cases:
 - expected_values:
+    MAZDA3_BAROMETRIC_P: 96
+  response: 7E80462F43360
+- expected_values:
+    MAZDA3_BAROMETRIC_P: 97
+  response: 7E80462F43361
+- expected_values:
     MAZDA3_BAROMETRIC_P: 100
   response: 7E80462F43364
 - expected_values:
