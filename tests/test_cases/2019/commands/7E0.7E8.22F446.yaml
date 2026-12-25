@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F446
 test_cases:
 - expected_values:
+    MAZDA3_AAT_7E0: -4
+  response: 7E80462F44624
+- expected_values:
     MAZDA3_AAT_7E0: -1
   response: 7E80462F44627
 - expected_values:
