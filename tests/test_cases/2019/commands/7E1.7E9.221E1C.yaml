@@ -10,5 +10,5 @@ test_cases:
     MAZDA3_TRANS_T_V6: 43.625
   response: 7E905621E1C02BA
 - expected_values:
-    MAZDA3_TRANS_T_V6: 65.375
-  response: 7E905621E1C0416
+    MAZDA3_TRANS_T_V6: 80.6875
+  response: 7E905621E1C050B
