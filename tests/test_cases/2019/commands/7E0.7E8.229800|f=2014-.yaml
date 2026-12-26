@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     MAZDA3_AC_P_SENS_V: 0.68848
   response: 7E80562980002C1
+- expected_values:
+    MAZDA3_AC_P_SENS_V: 0.72754
+  response: 7E80562980002E9
