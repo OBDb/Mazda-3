@@ -31,6 +31,7 @@ supported_commands_by_ecu:
   - 7DF.0105
   - 7DF.0106
   - 7DF.010D
+  - 7DF.010F
   - 7DF.011F
   - 7DF.012F
   - 7DF.0131

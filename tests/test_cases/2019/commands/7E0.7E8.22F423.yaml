@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     MAZDA3_FUEL_P: 100300
   response: 7E80562F42303EB
+- expected_values:
+    MAZDA3_FUEL_P: 197200
+  response: 7E80562F42307B4
