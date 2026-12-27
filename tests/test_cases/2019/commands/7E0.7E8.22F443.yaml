@@ -1,17 +1,8 @@
 command_id: 7E0.7E8.22F443
 test_cases:
 - expected_values:
-    MAZDA3_ENG_LOAD_ACT: 11.76471
-  response: 7E80562F443001E
+    MAZDA3_ENG_LOAD_ACT: 10.58824
+  response: 7E80562F443001B
 - expected_values:
-    MAZDA3_ENG_LOAD_ACT: 14.90196
-  response: 7E80562F4430026
-- expected_values:
-    MAZDA3_ENG_LOAD_ACT: 19.21569
-  response: 7E80562F4430031
-- expected_values:
-    MAZDA3_ENG_LOAD_ACT: 20
-  response: 7E80562F4430033
-- expected_values:
-    MAZDA3_ENG_LOAD_ACT: 22.7451
-  response: 7E80562F443003A
+    MAZDA3_ENG_LOAD_ACT: 87.05882
+  response: 7E80562F44300DE

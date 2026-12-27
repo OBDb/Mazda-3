@@ -7,5 +7,8 @@ test_cases:
     MAZDA3_CL_LC: 0.38647
   response: 7E8056203BD0C5E
 - expected_values:
+    MAZDA3_CL_LC: 0.92493
+  response: 7E8056203BD1D99
+- expected_values:
     MAZDA3_CL_LC: -0.1095
   response: 7E8056203BDFC7F
