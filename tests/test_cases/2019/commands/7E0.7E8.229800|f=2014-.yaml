@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.229800|f=2014-
 test_cases:
 - expected_values:
-    MAZDA3_AC_P_SENS_V: 0.6543
-  response: 7E805629800029E
+    MAZDA3_AC_P_SENS_V: 0.50781
+  response: '7E8056298000208'
 - expected_values:
-    MAZDA3_AC_P_SENS_V: 0.68848
-  response: 7E80562980002C1
+    MAZDA3_AC_P_SENS_V: 0.74707
+  response: 7E80562980002FD
 - expected_values:
-    MAZDA3_AC_P_SENS_V: 0.72754
-  response: 7E80562980002E9
+    MAZDA3_AC_P_SENS_V: 0.75684
+  response: '7E8056298000307'

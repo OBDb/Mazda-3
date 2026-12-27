@@ -4,5 +4,11 @@ test_cases:
     MAZDA3_HPFP_DES: 1450.3774
   response: 7E8056203DC03E8
 - expected_values:
-    MAZDA3_HPFP_DES: 2127.70364
-  response: 7E8056203DC05BB
+    MAZDA3_HPFP_DES: 1856.48307
+  response: 7E8056203DC0500
+- expected_values:
+    MAZDA3_HPFP_DES: 2597.62592
+  response: 7E8056203DC06FF
+- expected_values:
+    MAZDA3_HPFP_DES: 2632.43498
+  response: 7E8056203DC0717

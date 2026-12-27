@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.22093C
 test_cases:
 - expected_values:
-    MAZDA3_ETC_ACT_DEG: 1.25195
-  response: 7E80562093C0281
+    MAZDA3_ETC_ACT_DEG: 0.28906
+  response: 7E80562093C0094
 - expected_values:
-    MAZDA3_ETC_ACT_DEG: 3.47266
-  response: 7E80562093C06F2
+    MAZDA3_ETC_ACT_DEG: 10.99805
+  response: 7E80562093C15FF
+- expected_values:
+    MAZDA3_ETC_ACT_DEG: 13
+  response: 7E80562093C1A00
+- expected_values:
+    MAZDA3_ETC_ACT_DEG: 39.62695
+  response: 7E80562093C4F41

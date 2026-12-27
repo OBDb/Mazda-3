@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     MAZDA3_OAR: -0.65936
   response: 7E8056203E8D5CD
+- expected_values:
+    MAZDA3_OAR: -0.65869
+  response: 7E8056203E8D5D8
+- expected_values:
+    MAZDA3_OAR: -0.61737
+  response: 7E8056203E8D87D

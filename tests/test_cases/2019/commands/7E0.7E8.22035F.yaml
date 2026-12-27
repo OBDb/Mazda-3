@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.22035F
 test_cases:
 - expected_values:
-    MAZDA3_RO2_V: 0.75293
-  response: 7E80562035F0303
+    MAZDA3_RO2_V: 0.01367
+  response: 7E80562035F000E
 - expected_values:
-    MAZDA3_RO2_V: 0.83789
-  response: 7E80562035F035A
+    MAZDA3_RO2_V: 0.74707
+  response: 7E80562035F02FD
 - expected_values:
-    MAZDA3_RO2_V: 0.87793
-  response: 7E80562035F0383
+    MAZDA3_RO2_V: 0.75195
+  response: 7E80562035F0302

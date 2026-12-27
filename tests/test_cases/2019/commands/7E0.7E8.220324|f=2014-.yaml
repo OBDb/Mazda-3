@@ -1,14 +1,8 @@
 command_id: 7E0.7E8.220324|f=2014-
 test_cases:
 - expected_values:
-    MAZDA3_HPFP_V: 1.44184
-  response: '7E8056203240127'
+    MAZDA3_HPFP_V: 1.36364
+  response: '7E8056203240117'
 - expected_values:
-    MAZDA3_HPFP_V: 1.4565
-  response: 7E805620324012A
-- expected_values:
-    MAZDA3_HPFP_V: 1.46139
-  response: 7E805620324012B
-- expected_values:
-    MAZDA3_HPFP_V: 1.88172
-  response: '7E8056203240181'
+    MAZDA3_HPFP_V: 2.49267
+  response: 7E80562032401FE
