@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MAZDA3_WARMUP_CLR: 152
   response: 7E80462F43098
+- expected_values:
+    MAZDA3_WARMUP_CLR: 255
+  response: 7E80462F430FF

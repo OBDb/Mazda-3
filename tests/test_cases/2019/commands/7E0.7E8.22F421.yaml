@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     MAZDA3_MIL_DIST: 0
   response: 7E80562F4210000
+- expected_values:
+    MAZDA3_MIL_DIST: 24218
+  response: 7E80562F4215E9A
+- expected_values:
+    MAZDA3_MIL_DIST: 24322
+  response: 7E80562F4215F02

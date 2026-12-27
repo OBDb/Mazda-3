@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F404
 test_cases:
 - expected_values:
-    MAZDA3_ENG_LOAD_PCT: 12.94118
-  response: 7E80462F40421
+    MAZDA3_ENG_LOAD_PCT: 12.15686
+  response: 7E80462F4041F
 - expected_values:
     MAZDA3_ENG_LOAD_PCT: 98.82353
   response: 7E80462F404FC

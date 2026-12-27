@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.22F43C
 test_cases:
 - expected_values:
-    MAZDA3_CAT_TEMP: 580.7
-  response: 7E80562F43C183F
+    MAZDA3_CAT_TEMP: 385.6
+  response: 7E80562F43C10A0
 - expected_values:
-    MAZDA3_CAT_TEMP: 602.7
-  response: 7E80562F43C191B
+    MAZDA3_CAT_TEMP: 651.6
+  response: 7E80562F43C1B04
+- expected_values:
+    MAZDA3_CAT_TEMP: 676.7
+  response: 7E80562F43C1BFF
+- expected_values:
+    MAZDA3_CAT_TEMP: 791.7
+  response: 7E80562F43C207D
