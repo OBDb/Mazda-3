@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     MAZDA3_PCM_VEH_ODO: 77185.7
   response: 7E80762F4A6000BC711
+- expected_values:
+    MAZDA3_PCM_VEH_ODO: 152334.9
+  response: 7E80762F4A600173E95
+- expected_values:
+    MAZDA3_PCM_VEH_ODO: 152345.1
+  response: 7E80762F4A600173EFB
+- expected_values:
+    MAZDA3_PCM_VEH_ODO: 152345.6
+  response: 7E80762F4A600173F00

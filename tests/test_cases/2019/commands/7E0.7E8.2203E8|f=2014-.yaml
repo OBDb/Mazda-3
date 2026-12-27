@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2203E8|f=2014-
 test_cases:
 - expected_values:
+    MAZDA3_OAR: -1
+  response: 7E8056203E8BC90
+- expected_values:
     MAZDA3_OAR: -0.93237
   response: 7E8056203E8C454
 - expected_values:
