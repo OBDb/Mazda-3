@@ -7,8 +7,5 @@ test_cases:
     MAZDA3_DIST_DTC_CLR: 3574
   response: 7E80562F4310DF6
 - expected_values:
-    MAZDA3_DIST_DTC_CLR: 3586
-  response: 7E80562F4310E02
-- expected_values:
-    MAZDA3_DIST_DTC_CLR: 3889
-  response: 7E80562F4310F31
+    MAZDA3_DIST_DTC_CLR: 4096
+  response: 7E80562F4311000
