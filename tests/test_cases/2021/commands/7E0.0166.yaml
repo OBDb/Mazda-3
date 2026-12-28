@@ -13,11 +13,11 @@ test_cases:
     MAFB_SUP: 0
   response: 7E80741660100FE0000
 - expected_values:
-    MAFA: 40
+    MAFA: 8
     MAFA_SUP: 1
     MAFB: 0
     MAFB_SUP: 0
-  response: '7E80741660105000000'
+  response: '7E80741660101000000'
 - expected_values:
     MAFA: 63.5
     MAFA_SUP: 1
