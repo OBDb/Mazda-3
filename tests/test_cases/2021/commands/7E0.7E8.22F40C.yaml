@@ -4,8 +4,8 @@ test_cases:
     MAZDA3_RPM: 0
   response: 7E80562F40C0000
 - expected_values:
-    MAZDA3_RPM: 1663.75
-  response: 7E80562F40C19FF
+    MAZDA3_RPM: 703.75
+  response: 7E80562F40C0AFF
 - expected_values:
     MAZDA3_RPM: 4378.75
   response: 7E80562F40C446B
