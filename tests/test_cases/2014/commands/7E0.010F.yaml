@@ -1,8 +1,8 @@
 command_id: 7E0.010F
 test_cases:
 - expected_values:
-    IAT: 6
-  response: 7E803410F2E
+    IAT: 4
+  response: 7E803410F2C
 - expected_values:
     IAT: 26
   response: 7E803410F42
